@@ -5,21 +5,21 @@
 class Termwise < Formula
   desc "A terminal assistant for command generation and quick answers"
   homepage "https://github.com/matteo-psnt/termwise"
-  version "0.2.8"
+  version "0.2.9"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/matteo-psnt/termwise/releases/download/v0.2.8/termwise_0.2.8_darwin_amd64.tar.gz"
-      sha256 "e6b673bf391163f24223aa1d5f86812875d22163eddbd4b71cc50f2c2455473e"
+      url "https://github.com/matteo-psnt/termwise/releases/download/v0.2.9/termwise_0.2.9_darwin_amd64.tar.gz"
+      sha256 "833661065ac00c37211368ebcba3db857fc65ec8efc327db1a8d9da50f821c00"
 
       define_method(:install) do
         bin.install "termwise"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/matteo-psnt/termwise/releases/download/v0.2.8/termwise_0.2.8_darwin_arm64.tar.gz"
-      sha256 "a7d3c83e6a1dc601cf05bb1841fff8ce71a5059bf1f1deb48568721307f44c6d"
+      url "https://github.com/matteo-psnt/termwise/releases/download/v0.2.9/termwise_0.2.9_darwin_arm64.tar.gz"
+      sha256 "23ffd2bd7c418f28237a444fcec1ec3e028d1ef10a881c5854d96d06a920131e"
 
       define_method(:install) do
         bin.install "termwise"
@@ -29,15 +29,15 @@ class Termwise < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/matteo-psnt/termwise/releases/download/v0.2.8/termwise_0.2.8_linux_amd64.tar.gz"
-      sha256 "5c917fddc54983cd2ce58ecb52b4850f64240d1196e48c0be4d6d0a6c658cf18"
+      url "https://github.com/matteo-psnt/termwise/releases/download/v0.2.9/termwise_0.2.9_linux_amd64.tar.gz"
+      sha256 "e9dccf82d949eeb0854eddd5b96e7bfe1c5b30631cdfca1629200476c15a9210"
       define_method(:install) do
         bin.install "termwise"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/matteo-psnt/termwise/releases/download/v0.2.8/termwise_0.2.8_linux_arm64.tar.gz"
-      sha256 "1de9e5eb0aa7acf7ce03f43e83f065cdc451e8816b48b7c94f023fb57d53f0ea"
+      url "https://github.com/matteo-psnt/termwise/releases/download/v0.2.9/termwise_0.2.9_linux_arm64.tar.gz"
+      sha256 "e60ad7f26258062326698158a9030f4b5c556b5ff644f5dc11748a82268da9b3"
       define_method(:install) do
         bin.install "termwise"
       end
