@@ -5,21 +5,21 @@
 class Termwise < Formula
   desc "A terminal assistant for command generation and quick answers"
   homepage "https://github.com/matteo-psnt/termwise"
-  version "0.2.1"
+  version "0.2.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/matteo-psnt/termwise/releases/download/v0.2.1/termwise_0.2.1_darwin_amd64.tar.gz"
-      sha256 "55ee796c0df39b73caa3728176e531ef3b79d1a7ce9fe44489c5ab5c89611f08"
+      url "https://github.com/matteo-psnt/termwise/releases/download/v0.2.2/termwise_0.2.2_darwin_amd64.tar.gz"
+      sha256 "38f3d79a79cc70935e8737e730c28c0779efa9ee58bf917f29b6b5dcf98eb7b0"
 
       define_method(:install) do
         bin.install "termwise"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/matteo-psnt/termwise/releases/download/v0.2.1/termwise_0.2.1_darwin_arm64.tar.gz"
-      sha256 "00bd3d5609167d66b622572a34a446ebb5fd0ebfcdf910e34793ee68579a0b96"
+      url "https://github.com/matteo-psnt/termwise/releases/download/v0.2.2/termwise_0.2.2_darwin_arm64.tar.gz"
+      sha256 "f996914cbbcee1e9322c27c7745f40b85ac4ba817f6604d0f70cb1181184781c"
 
       define_method(:install) do
         bin.install "termwise"
@@ -29,15 +29,15 @@ class Termwise < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/matteo-psnt/termwise/releases/download/v0.2.1/termwise_0.2.1_linux_amd64.tar.gz"
-      sha256 "ce5176244d48b332864bbfcef032b56467c643330138e80f4856c20e2570636e"
+      url "https://github.com/matteo-psnt/termwise/releases/download/v0.2.2/termwise_0.2.2_linux_amd64.tar.gz"
+      sha256 "a76214d5bd40186436cb9b29616f42004006704b1b86458b71ac2b1d42d89398"
       define_method(:install) do
         bin.install "termwise"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/matteo-psnt/termwise/releases/download/v0.2.1/termwise_0.2.1_linux_arm64.tar.gz"
-      sha256 "9920b504432ef7a92a379200952f69bb4ae1c00adf7b84184dfca3dc42814268"
+      url "https://github.com/matteo-psnt/termwise/releases/download/v0.2.2/termwise_0.2.2_linux_arm64.tar.gz"
+      sha256 "91ab266d682d41650d547b641815bf14eb58778614a31c4020bb78608e132d4b"
       define_method(:install) do
         bin.install "termwise"
       end
@@ -45,7 +45,7 @@ class Termwise < Formula
   end
 
   def caveats
-    <<~EOS
+    <<~'EOS'
       Add the shell integration to your rc file:
         eval "$(termwise init zsh)"     # ~/.zshrc
         eval "$(termwise init bash)"    # ~/.bashrc
